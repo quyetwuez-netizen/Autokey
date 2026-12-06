@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "autokey",
+  "version": "${version}",
+  "name": "Auto Heavy Core Key",
+  "description": "Tự dùng Ominous Trial Key khi vault hiện Heavy Core.",
+  "environment": "client",
+  "entrypoints": { "client": ["vn.autokey.AutoKeyClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
